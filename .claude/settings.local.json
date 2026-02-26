@@ -1,0 +1,37 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python:*)",
+      "Bash(grep:*)",
+      "Bash(tasklist:*)",
+      "Bash(findstr:*)",
+      "Bash(dir:*)",
+      "Bash(del analyze_current_page.py analyze_mpstats.py analyze_page_structure.py find_add_button.py find_all_ozon_elements.py find_near_slova.py find_platform_field.py find_platform_selector.py check_and_find_tabs.py check_current_page.py check_download_result.py check_dropdown.py check_final_page.py check_mpstats_auth.py check_mpstats_buttons.py check_results_page.py check_tabs_area.py check_words_tab.py click_best_clusters.py click_chevron.py click_ozon_button.py click_ozon_div.py click_platform_selector.py complete_workflow_with_tabs.py deep_analyze_mpstats.py deep_search_all.py explore_menu.py find_submit_button.py full_workflow.py mpstats_with_download.py ozon_seller_extractor.py ozon_unique_sellers.py reset_and_run.py search_all_text.py search_variations.py select_ozon_platform.py simple_ozon_select.py test_download_click.py test_download_popup.py test_mpstats_interaction.py test_ozon_li.py test_ozon_selection.py test_selectors_cdp.py)",
+      "Bash(ls:*)",
+      "Bash(curl:*)",
+      "mcp__playwright__browser_navigate",
+      "mcp__playwright__browser_click",
+      "mcp__playwright__browser_evaluate",
+      "mcp__playwright__browser_press_key",
+      "mcp__playwright__browser_wait_for",
+      "mcp__web-reader__webReader",
+      "mcp__web-search-prime__webSearchPrime",
+      "Bash(chcp:*)",
+      "Bash($env:PYTHONIOENCODING='utf-8')",
+      "mcp__playwright__browser_snapshot",
+      "Bash(awk:*)",
+      "Bash(uv:*)",
+      "Bash(where:*)",
+      "Bash(\"C:\\\\Users\\\\jilig\\\\.local\\\\bin\\\\duckduckgo-mcp-server.exe\" --help)",
+      "Bash(pytest:*)",
+      "Bash(for:*)",
+      "Bash(do cat:*)",
+      "Bash(do if [ ! -f \"$d/description.txt\" ])",
+      "Bash(then echo \"$d\")",
+      "Bash(fi)",
+      "Bash(done)",
+      "mcp__ddg-search__search",
+      "mcp__ddg-search__fetch_content"
+    ]
+  }
+}
